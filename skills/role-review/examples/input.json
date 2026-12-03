@@ -1,0 +1,11 @@
+{
+  "schema": [
+    "invoice-reader",
+    "invoice-writer",
+    "auditor"
+  ],
+  "used": [
+    "invoice-reader",
+    "auditor"
+  ]
+}
